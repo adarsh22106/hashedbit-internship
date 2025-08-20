@@ -1,0 +1,80 @@
+.container {
+  padding: 25px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+  background-color: #1a1a1a;
+  color: #cfd8dc;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 140, 255, 0.2);
+  margin-top: 60px;
+}
+
+.input-section {
+  margin-bottom: 18px;
+}
+
+.input-section input {
+  padding: 10px;
+  width: 60%;
+  margin-right: 10px;
+  border-radius: 6px;
+  border: 1px solid #2c3e50;
+  background-color: #101820;
+  color: #e3f2fd;
+  outline: none;
+}
+
+.input-section input:focus {
+  border-color: #2196f3;
+  box-shadow: 0 0 6px rgba(33, 150, 243, 0.6);
+}
+
+.input-section button {
+  padding: 10px 14px;
+  background-color: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 0 8px rgba(21, 101, 192, 0.6);
+  transition: all 0.3s ease;
+}
+
+.input-section button:hover {
+  background-color: #1e88e5;
+  box-shadow: 0 0 12px rgba(33, 150, 243, 0.8);
+}
+
+.todo-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.todo-list li {
+  margin: 10px 0;
+  background-color: #242424;
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #e0f7fa;
+  box-shadow: 0 0 5px rgba(0, 140, 255, 0.1);
+}
+
+.delete-btn {
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.delete-btn:hover {
+  background-color: #e53935;
+  box-shadow: 0 0 8px rgba(255, 82, 82, 0.6);
+}

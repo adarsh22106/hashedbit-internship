@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic-CSS</title>
+  <style>
+    .text-here {
+      font-size: 55px;
+      font-family: sans-serif;
+      color: black;
+      text-decoration: none;
+      font-style: normal;
+      font-weight: normal;
+    }
+
+    .stylebt {
+      margin-right: 10px;
+    }
+
+    input, select, button {
+      margin: 5px;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="text-here" id="text-container">This is some example text</div>
+
+  <!-- Color input -->
+  <input type="text" id="colorbox" placeholder="Enter color name or hex">
+  <button id="colorchange">Change Colour</button>
+
+  <br><br>
+
+  <!-- Font size range -->
+  <label for="fontsize">Font Size:</label>
+  <input type="range" id="fontsize" min="10" max="100" value="55">
+
+  <br><br>
+
+  <!-- Style buttons -->
+  <button id="italic" class="stylebt">Italics</button>
+  <button id="underline" class="stylebt">Underline</button>
+  <button id="bold" class="stylebt">Bold</button>
+
+  <br><br>
+
+  <!-- Font family dropdown -->
+  <label for="list">Font Family:</label>
+  <select id="list">
+    <option value="serif">Serif</option>
+    <option value="sans-serif">Sans-Serif</option>
+    <option value="monospace">Monospace</option>
+    <option value="cursive">Cursive</option>
+    <option value="fantasy">Fantasy</option>
+  </select>
+
+  <br><br>
+
+  <!-- Get CSS button -->
+  <button id="getstyle">Get CSS</button>
+  <p id="css-props"></p>
+
+  <script>
+    const textDiv = document.getElementById("text-container");
+
+    // Change color
+    document.getElementById("colorchange").onclick = function () {
+      const color = document.getElementById("colorbox").value;
+      textDiv.style.color = color;
+    };
+
+    // Change font size
+    document.getElementById("fontsize").oninput = function () {
+      const size = this.value;
+      textDiv.style.fontSize = size + "px";
+    };
+
+    // Toggle italic
+    document.getElementById("italic").onclick = function () {
+      textDiv.style.fontStyle =
+        textDiv.style.fontStyle === "italic" ? "normal" : "italic";
+    };
+
+    // Toggle underline
+    document.getElementById("underline").onclick = function () {
+      textDiv.style.textDecoration =
+        textDiv.style.textDecoration === "underline" ? "none" : "underline";
+    };
+
+    // Toggle bold
+    document.getElementById("bold").onclick = function () {
+      textDiv.style.fontWeight =
+        textDiv.style.fontWeight === "bold" ? "normal" : "bold";
+    };
+
+    // Change font family
+    document.getElementById("list").onchange = function () {
+      textDiv.style.fontFamily = this.value;
+    };
+
+    // Show applied CSS styles
+    document.getElementById("getstyle").onclick = function () {
+      const style = window.getComputedStyle(textDiv);
+      const cssText = `color: ${style.color}; font-size: ${style.fontSize}; font-family: ${style.fontFamily}; text-decoration: ${style.textDecoration}; font-style: ${style.fontStyle}; font-weight: ${style.fontWeight};`;
+      document.getElementById("css-props").textContent = cssText;
+    };
+  </script>
+
+</body>
+</html>

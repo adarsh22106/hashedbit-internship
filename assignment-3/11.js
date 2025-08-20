@@ -1,0 +1,32 @@
+let input = {
+    student1: {
+        subject1: 44,
+        subject2: 56,
+        subject3: 87,
+        subject4: 97,
+        subject5: 37
+    },
+    student2: {
+        subject1: 44,
+        subject2: 56,
+        subject3: 87,
+        subject4: 97,
+        subject5: 37
+    },
+    student3: {
+        subject1: 44,
+        subject2: 56,
+        subject3: 87,
+        subject4: 97,
+        subject5: 37
+    }
+};
+
+let output = Object.entries(input).map(([key, subjects]) => {
+    let scores = Object.values(subjects);
+    let avg = scores.reduce((a, b) => a + b, 0) / scores.length;
+    return { [key]: { average: avg } };
+});
+
+console.log(output);
+

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Webpage</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background-color: #fdfdfd;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 25px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 600;
+    }
+
+    .social a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-size: 18px;
+    }
+
+    nav {
+      background-color: #34495e;
+      padding: 12px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .container {
+      display: flex;
+      flex: 1;
+      padding: 20px;
+    }
+
+    .sidebar {
+      width: 22%;
+      padding: 15px;
+      background-color: #f4f4f4;
+      border-right: 1px solid #ddd;
+    }
+
+    .sidebar h3 {
+      margin-bottom: 10px;
+    }
+
+    .sidebar p {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #333;
+    }
+
+    .main {
+      width: 78%;
+      padding: 15px;
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .box {
+      flex: 1 1 30%;
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 12px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    .box h3 {
+      margin-bottom: 10px;
+      font-size: 18px;
+    }
+
+    .box img {
+      width: 100%;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+
+    .box p {
+      font-size: 14px;
+      color: #555;
+      line-height: 1.5;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .sidebar,
+      .main {
+        width: 100%;
+      }
+
+      .box {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">WebStudio</div>
+    <div class="social">
+      <a href="#">🌐</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Updates</h3>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla convallis lorem nec ante viverra, vitae dictum purus lacinia.</p>
+    </aside>
+
+    <main class="main">
+      <div class="box">
+        <h3>Creative Design</h3>
+        <img src="https://99designs-blog.imgix.net/blog/wp-content/uploads/2022/04/f-e1649635721748.jpeg?auto=format&q=60&fit=max&w=930" alt="Design Image" />
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc a turpis id eros blandit feugiat.</p>
+      </div>
+
+      <div class="box">
+        <h3>Smart Solutions</h3>
+        <img src="https://cdn4.vectorstock.com/i/1000x1000/91/03/smart-solution-logo-vector-21669103.jpg" alt="Solutions Image" />
+        <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium.</p>
+      </div>
+
+      <div class="box">
+        <h3>Fast Delivery</h3>
+        <img src="https://images.vexels.com/media/users/3/194697/raw/be23ece867f4e9e37ad25e59bb8544d2-fast-delivery-logo-design.jpg" alt="Delivery Image" />
+        <p>Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam.</p>
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    Copyright © 2025
+  </footer>
+
+</body>
+</html>
